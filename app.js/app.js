@@ -17,7 +17,7 @@ export default function App() {
       <View style={styles.inputRow}>
         <TextInput
           style={styles.input}
-          placeholder="What would you like to focus on today"
+          placeholder="What would you like to focu"
           value={input}
           onChangeText={setInput}
         />
